@@ -1,9 +1,9 @@
-The table below talks about "developer needs" without having validated them or
+The table below talks about “developer needs” without having validated them or
 discussing whether each separate need has to be addressed by this proposal.
-It's purpose is solely to organize these needs with the proposed solutions to
+It’s purpose is solely to organize these needs with the proposed solutions to
 be able to talk about them in a clear and organized way.
 
-The "Proposed Solution" is meant to be a living column showing the status quo
+The “Proposed Solution” is meant to be a living column showing the status quo
 based on the most current proposal.
 
 <table>
@@ -41,7 +41,7 @@ based on the most current proposal.
 
 <tr>
 <td>To define a function in terms of a series of function calls in left-to-right order</td>
-<td><code>Function.compose(...fns.reverse())</code></td>
+<td><code>Function.flow(...fns)</code></td>
 <td>
 
 - [`flow` in Lodash](https://lodash.com/docs/4.17.15#flow)
@@ -54,7 +54,7 @@ based on the most current proposal.
 
 <tr>
 <td>To define a function in terms of a series of function calls in right-to-left order</td>
-<td><code>Function.compose(...fns)</code></td>
+<td><code>Function.flow(...fns.reverse())</code></td>
 <td>
 
 - [`compose` in Ramda](https://ramdajs.com/docs/#compose)
