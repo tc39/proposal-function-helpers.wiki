@@ -105,6 +105,7 @@ based on the most current proposal.
 
 - [`constant` in lodash](https://lodash.com/docs/4.17.15#constant)
 - [`always` in Ramda](https://ramdajs.com/docs/#always)
+- [`constant` in fp-ts](https://gcanti.github.io/fp-ts/modules/function.ts.html#constant)
 - [`K` in Sanctuary](https://sanctuary.js.org/#K)
 - [`constant-function` in stdlib](https://stdlib.io/docs/api/latest/@stdlib/utils/constant-function)
 - [`K` from combinatory logic](https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45)
@@ -120,6 +121,7 @@ based on the most current proposal.
 
 - [`identity` in lodash](https://lodash.com/docs/4.17.15#identity)
 - [`identity` in Ramda](https://ramdajs.com/docs/#identity)
+- [`identity` in fp-ts](https://gcanti.github.io/fp-ts/modules/function.ts.html#identity)
 - [`I` in Sanctuary](https://sanctuary.js.org/#I)
 - [`identity-function` in stdlib](https://stdlib.io/docs/api/latest/@stdlib/utils/identity-function)
 - [`I` from combinatory logic](https://gist.github.com/Avaq/1f0636ec5c8d6aed2e45)
