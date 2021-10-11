@@ -1,6 +1,6 @@
 The table below talks about “developer needs” without having validated them or
 discussing whether each separate need has to be addressed by this proposal.
-It’s purpose is solely to organize these needs with the proposed solutions to
+Its purpose is solely to organize these needs with the proposed solutions to
 be able to talk about them in a clear and organized way.
 
 The “Proposed Solution” is meant to be a living column showing the status quo
