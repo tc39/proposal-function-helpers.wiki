@@ -1,6 +1,6 @@
 Each row in the table below represents a “developer need“ which has been expressed through one or more issues in this repository. For each need, we record precedents addressing this need, and the way that the Function Helpers proposals *currently* addresses the need. Having the needs listed here is just a way to organize information for the facilitation of clear and informed communication.
 
-The addition of a “need“ to the table does not necessarily mean that addressing it (better or more directly) is within the scope of this proposal.
+The addition of a “need“ to the table does not necessarily mean that addressing it (better or more directly) is within the scope of this proposal. If a need has currently been deemed *out of scope* of the proposal, we will use ~strike through~ to indicate it.
 
 <table>
 <thead>
@@ -117,7 +117,11 @@ x => Function.pipeAsync(x, ...fns.reverse())
 </tr>
 
 <tr>
-<td>To (partially) compose two unary functions in right-to-left order</td>
+<td>
+
+~To (partially) compose two unary functions in right-to-left order~ [[1]](https://github.com/js-choi/proposal-function-helpers/issues/5#issuecomment-933812250)
+
+</td>
 <td>
 
 ```js
