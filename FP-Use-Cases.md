@@ -1,10 +1,6 @@
-The table below talks about “developer needs” without having validated them or
-discussing whether each separate need has to be addressed by this proposal.
-Its purpose is solely to organize these needs with the proposed solutions to
-be able to talk about them in a clear and organized way.
+Each row in the table below represents a “developer need“ which has been expressed through one or more issues in this repository. For each need, we record precedents addressing this need, and the way that the Function Helpers proposals *currently* addresses the need. Having the needs listed here is just a way to organize information for the facilitation of clear and informed communication.
 
-The “Proposed Solution” is meant to be a living column showing the status quo
-based on the most current proposal.
+The addition of a “need“ to the table does not necessarily mean that addressing it (better or more directly) is within the scope of this proposal.
 
 <table>
 <thead>
