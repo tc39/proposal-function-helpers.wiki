@@ -18,7 +18,13 @@ based on the most current proposal.
 
 <tr>
 <td>To apply a series of unary functions to a value in left-to-right order</td>
-<td><code>Function.pipe(value, ...fns)</code></td>
+<td>
+
+```js
+Function.pipe(value, ...fns)
+```
+
+</td>
 <td>
 
 - [`pipe` in fp-ts](https://gcanti.github.io/fp-ts/modules/function.ts.html#pipe)
@@ -34,14 +40,26 @@ based on the most current proposal.
 
 <tr>
 <td>To apply a series of unary async functions to a value in left-to-right order</td>
-<td><code>Function.pipeAsync(value, ...fns)</code></td>
+<td>
+
+```js
+Function.pipeAsync(value, ...fns)
+```
+
+</td>
 <td>
 </td>
 </tr>
 
 <tr>
 <td>To define a function in terms of a series of function calls in left-to-right order</td>
-<td><code>Function.flow(...fns)</code></td>
+<td>
+
+```js
+Function.flow(...fns)
+```
+
+</td>
 <td>
 
 - [`flow` in Lodash](https://lodash.com/docs/4.17.15#flow)
@@ -54,7 +72,13 @@ based on the most current proposal.
 
 <tr>
 <td>To define a function in terms of a series of function calls in right-to-left order</td>
-<td><code>Function.flow(...fns.reverse())</code></td>
+<td>
+
+```js
+Function.flow(...fns.reverse())
+```
+
+</td>
 <td>
 
 - [`compose` in Ramda](https://ramdajs.com/docs/#compose)
@@ -65,7 +89,13 @@ based on the most current proposal.
 
 <tr>
 <td>To define a function in terms of a series of async function calls in left-to-right order</td>
-<td><code>x => Function.pipeAsync(x, ...fns)</code></td>
+<td>
+
+```js
+x => Function.pipeAsync(x, ...fns)
+```
+
+</td>
 <td>
 
 - [`pipeP` in Ramda](https://ramdajs.com/docs/#pipeP)
@@ -76,7 +106,13 @@ based on the most current proposal.
 
 <tr>
 <td>To define a function in terms of a series of async function calls in right-to-left order</td>
-<td><code>x => Function.pipeAsync(x, ...fns.reverse())</code></td>
+<td>
+
+```js
+x => Function.pipeAsync(x, ...fns.reverse())
+```
+
+</td>
 <td>
 
 - [`composeP` in Ramda](https://ramdajs.com/docs/#composeP)
@@ -86,7 +122,13 @@ based on the most current proposal.
 
 <tr>
 <td>To (partially) compose two unary functions in right-to-left order</td>
-<td><code>Function.compose.bind(Function, f)(g)(x)</code></td>
+<td>
+
+```js
+Function.compose.bind(Function, f)(g)(x)
+```
+
+</td>
 <td>
 
 - [`compose` in Sanctuary](https://sanctuary.js.org/#compose)
@@ -100,7 +142,13 @@ based on the most current proposal.
 
 <tr>
 <td>To create a function that always returns the same value</td>
-<td><code>Function.constant(value)</code></td>
+<td>
+
+```js
+Function.constant(value)
+```
+
+</td>
 <td>
 
 - [`constant` in lodash](https://lodash.com/docs/4.17.15#constant)
@@ -116,7 +164,13 @@ based on the most current proposal.
 
 <tr>
 <td>A function that returns its input unchanged to be used as an argument to HOFs</td>
-<td><code>Function.identity</code></td>
+<td>
+
+```js
+Function.identity
+```
+
+</td>
 <td>
 
 - [`identity` in lodash](https://lodash.com/docs/4.17.15#identity)
@@ -132,7 +186,13 @@ based on the most current proposal.
 
 <tr>
 <td>A way to run side effects inside a functional pipeline</td>
-<td><code>x => { sideEffect(x); return x; }</code></td>
+<td>
+
+```js
+x => { sideEffect(x); return x; }
+```
+
+</td>
 <td>
 
 - [`tap` in Ramda](https://ramdajs.com/docs/#tap)
