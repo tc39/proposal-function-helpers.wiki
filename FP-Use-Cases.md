@@ -125,7 +125,7 @@ x => Function.pipeAsync(x, ...fns.reverse())
 <td>
 
 ```js
-Function.compose.bind(Function, f)(g)(x)
+f => g => x => f(g(x))
 ```
 
 </td>
