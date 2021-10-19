@@ -88,7 +88,7 @@ Function.flow(...fns.reverse())
 <td>
 
 ```js
-x => Function.pipeAsync(x, ...fns)
+Function.flowAsync(...fns)
 ```
 
 </td>
