@@ -189,7 +189,7 @@ Function.identity
 <td>
 
 ```js
-Function.tap(sideEffect)
+Function.aside(sideEffect)
 ```
 
 </td>
